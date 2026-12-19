@@ -1,0 +1,30 @@
+{
+ "brand": "VELOCITY NORWEGIAN",
+ "language": "Norwegian",
+ "native_label": "NORSK",
+ "level": "A2",
+ "speaking": "snakker",
+ "listening": "lytter",
+ "host1": "LARS",
+ "host2": "INGRID",
+ "site": "velocitynorwegian.com",
+ "accent": [
+  255,
+  170,
+  190
+ ],
+ "accent2": [
+  225,
+  60,
+  90
+ ],
+ "text_keys": [
+  "target"
+ ],
+ "translit_key": null,
+ "script_font": null,
+ "shape": false,
+ "rtl": false,
+ "spaced": true,
+ "lang_tag": "nb"
+}
